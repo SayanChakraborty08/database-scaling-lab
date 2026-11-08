@@ -17,8 +17,8 @@ Thank you for your interest in contributing! This document provides guidelines f
 
 ```bash
 # Fork on GitHub, then clone your fork
-git clone https://github.com/Anchalpatil27/database-layering
-cd database-layering
+git clone https://github.com/SayanChakraborty08/database-scaling-lab
+cd database-scaling-lab
 ```
 
 ### 2. Set Up Development Environment
@@ -96,7 +96,7 @@ refactor: improve connection pool management
 ## 🏗️ Project Structure
 
 ```
-database-layering/
+database-scaling-lab/
 ├── l0-single-db/          # Layer 0 implementation
 │   ├── app/               # Application code
 │   ├── tests/             # Tests

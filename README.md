@@ -1,5 +1,7 @@
 # Database Architecture Layers
 
+Adapted from [Database Architecture Layers](https://github.com/rohansen856/database-layering) via [Anchalpatil27/database-layering](https://github.com/Anchalpatil27/database-layering) under the [MIT license](LICENSE). The dates reconstruct a learning schedule and do not represent original development dates.
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/downloads/)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-15-blue.svg)](https://www.postgresql.org/)
@@ -48,8 +50,8 @@ This project provides working implementations of progressively complex database 
 
 ```bash
 # Clone the repository
-git clone https://github.com/Anchalpatil27/database-layering
-cd database-layering
+git clone https://github.com/SayanChakraborty08/database-scaling-lab
+cd database-scaling-lab
 
 # Navigate to any layer
 cd l<N>-<name>/
